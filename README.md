@@ -51,3 +51,7 @@ sem depender do e-mail da pessoa, dá para ligar o chat a um serviço de formul�
 - "Ver as fases" e o card Serviço 01 sempre abrem as fases na Fase 1, Diagnóstico.
 - Os cartõezinhos "Para a empresa" e "Para cada pessoa" do banner da Início abrem o Método
   com o público certo selecionado.
+
+## Contribuidores
+
+- Luiz Gustavo Gavinho (lgavinho)
